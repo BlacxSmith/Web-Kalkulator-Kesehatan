@@ -57,7 +57,7 @@ form.addEventListener("submit", function (event) {
   } else if (skor <= 5) {
     kategori = "Risiko Sedang";
     keterangan = "Terdapat beberapa faktor risiko. Perhatikan pola makan dan aktivitas fisik.";
-  } else {
+  } else { (skor <= 9)
     kategori = "Risiko Tinggi";
     keterangan = "Terdapat beberapa faktor risiko. Sebaiknya konsultasikan kondisi kesehatan dan lakukan pemeriksaan gula darah.";
   }
